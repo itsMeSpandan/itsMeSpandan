@@ -15,7 +15,7 @@
 <a href="https://github.com/itsMeSpandan/adamas-care-website"><img src="./assets/salon.svg" width="49%" alt="adamas-care-website"></a>
 <a href="https://github.com/itsMeSpandan/speech-emotion-detection"><img src="./assets/emotion.svg" width="49%" alt="speech-emotion-detection"></a>
 
-<a href="https://github.com/itsMeSpandan/WorkFrameB"><img src="./assets/workframe.svg" width="100%" alt="WorkFrameB"></a>
+<a href="https://github.com/itsMeSpandan/Waste-Classification-using-DL-RCNN"><img src="./assets/rcnn.svg" width="100%" alt="Waste-Classification-using-DL-RCNN"></a>
 
 </div>
 
